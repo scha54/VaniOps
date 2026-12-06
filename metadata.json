@@ -1,0 +1,6 @@
+{
+  "name": "VaniOps",
+  "description": "Voice-First Agentic Operations Copilot converting regional code-switched field speech into verified ERP, ledger, and inventory transactions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
