@@ -1,6 +1,6 @@
-import { FunctionDeclaration, GoogleGenAI, Type } from '@google/genai';
-import { erpStore } from './erpStore';
-import { ChannelFormat, TransactionType } from '../src/types/vaniops';
+import { GoogleGenAI, Type, type FunctionDeclaration } from '@google/genai';
+import { erpStore } from './erpStore.ts';
+import type { ChannelFormat, TransactionType } from '../src/types/vaniops.ts';
 
 const apiKey = process.env.GEMINI_API_KEY;
 

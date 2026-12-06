@@ -1,4 +1,4 @@
-import {
+import type {
   AgentTraceStep,
   ErpSnapshot,
   ErpTransaction,
@@ -8,7 +8,7 @@ import {
   SessionMetrics,
   TransactionLineItem,
   TransactionType,
-} from '../src/types/vaniops';
+} from '../src/types/vaniops.ts';
 
 function createInitialInventory(): InventoryItem[] {
   return [

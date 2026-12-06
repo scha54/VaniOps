@@ -4,8 +4,8 @@ import http from 'http';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { WebSocketServer, WebSocket } from 'ws';
-import { LiveServerMessage, Modality, Content } from '@google/genai';
-import { erpStore } from './server/erpStore';
+import { Modality, type LiveServerMessage, type Content } from '@google/genai';
+import { erpStore } from './server/erpStore.ts';
 import {
   ai,
   liveAi,
@@ -13,8 +13,8 @@ import {
   VANIOPS_TOOL_DECLARATIONS,
   executeErpTool,
   generateChannelTransformation,
-} from './server/geminiClient';
-import { ChannelFormat } from './src/types/vaniops';
+} from './server/geminiClient.ts';
+import type { ChannelFormat } from './src/types/vaniops.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
